@@ -141,6 +141,8 @@ section.alt{background:var(--paper-2)}
 .locked .lock svg{width:22px;height:22px;stroke:var(--acc);fill:none;stroke-width:2}
 .locked h3{font-size:1.5rem;font-weight:800;letter-spacing:-.02em}
 .locked p{color:var(--ink-soft);font-size:1.05rem}
+.locked.open{border-style:solid;border-color:var(--acc)}
+.locked.open .btn{justify-self:start}
 .locked .badge{justify-self:start;font-family:var(--mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);border:1px solid var(--acc);border-radius:999px;padding:5px 12px}
 
 /* about */
@@ -172,6 +174,7 @@ footer .wrap{display:grid;gap:20px}
       <li><a href="#projects">Projects</a></li>
       <li><a href="#code">GitHub</a></li>
       <li><a href="#learn">Learn</a></li>
+      <li><a href="cohort/">Cohort</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#connect">Connect</a></li>
       <li class="keep"><a class="btn solid navbtn" href="#community">Join the community</a></li>
@@ -287,15 +290,15 @@ footer .wrap{display:grid;gap:20px}
   <section id="soon" class="alt">
     <div class="wrap">
       <div class="sec-head">
-        <p class="label">Coming soon</p>
-        <h2>Opening in the next season.</h2>
+        <p class="label">Programmes</p>
+        <h2>Now open, and coming next.</h2>
       </div>
       <div class="locked-grid">
-        <article class="locked">
+        <article class="locked open" id="cohort">
           <div class="lock" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
-          <h3>Data Analyst Cohorts</h3>
-          <p>Small, live groups that take one real dataset from download to dashboard to a story you can tell in an interview.</p>
-          <span class="badge">Coming soon</span>
+          <h3>PEKTHUB Cohort</h3>
+          <p>My 6 month data mentorship programme. Current members, this is where you'll find your syllabus and weekly newsletters. You'll need the group password.</p>
+          <a class="btn solid" href="cohort/">Cohort login</a>
         </article>
         <article class="locked">
           <div class="lock" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
