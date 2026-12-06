@@ -164,6 +164,9 @@ section.alt{background:var(--paper-2)}
 @media (max-width:820px){.about{grid-template-columns:1fr}}
 .about .big{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.03em;line-height:1.1}
 .about .big em{font-family:var(--body);font-weight:400;color:var(--acc)}
+.about-left{display:grid;gap:24px;min-width:0}
+.about-photo{margin:0;border-radius:18px;overflow:hidden;aspect-ratio:4/5;max-width:420px;box-shadow:0 0 0 1px var(--line)}
+.about-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
 .about .copy{display:grid;gap:16px}
 .path{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 .path span{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;background:var(--paper);border:1px solid var(--line);border-radius:6px}
@@ -345,7 +348,10 @@ footer .wrap{display:grid;gap:20px}
 
   <section id="about">
     <div class="wrap about">
-      <p class="big">I did not switch to data. <em>I continued.</em></p>
+      <div class="about-left">
+        <p class="big">I did not switch to data. <em>I continued.</em></p>
+        <figure class="about-photo"><img src="paula-graduation.jpg" alt="Paula on graduation day, raising her cap and holding flowers" width="800" height="1036" loading="lazy"></figure>
+      </div>
       <div class="copy">
         <p>I came to data through pharmacy, public health and psychotherapy. Each one taught me that every number belongs to a person, a customer or a decision that has not been asked the right question yet.</p>
         <p>Today I work with all kinds of data, from health records to transactions to training sets for neural networks. I write for two people at once: the analyst who wants to learn something about the data, and the person who wants to learn something about their own life.</p>
@@ -367,6 +373,7 @@ footer .wrap{display:grid;gap:20px}
       <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn <small>Paula Ekene</small></a>
       <a href="https://github.com/DrPaulaEkene" target="_blank" rel="noopener">GitHub <small>DrPaulaEkene</small></a>
       <a href="https://substack.com/@paulalytics" target="_blank" rel="noopener">Substack <small>Paulalytics</small></a>
+      <a href="https://www.youtube.com/@paulalytics" target="_blank" rel="noopener">YouTube <small>@paulalytics</small></a>
     </div>
     <p class="fine">Views here are my own. © 2026 Paulalytics</p>
   </div>
