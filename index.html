@@ -182,6 +182,31 @@ footer .wrap{display:grid;gap:20px}
 .sig{font-style:italic;font-size:1.3rem}
 .fine{color:var(--ink-soft);font-size:.95rem}
 
+/* demystify data tools */
+.story{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start;margin-bottom:36px}
+@media (max-width:820px){.story{grid-template-columns:1fr;gap:22px}}
+.story-text{display:grid;gap:16px;min-width:0}
+.story-text p{color:var(--ink)}
+.story-text .why-line{font-style:italic;font-size:1.3rem;border-left:4px solid var(--acc);padding-left:16px;color:var(--ink)}
+.start-card{background:var(--ink);color:var(--paper);border-radius:20px;padding:28px;display:grid;gap:14px;align-content:start}
+.start-card .label{color:var(--acc)}
+.start-card h3{font-size:clamp(1.5rem,3vw,2rem);font-weight:800;letter-spacing:-.02em}
+.start-card p{opacity:.85;font-size:1.05rem}
+.start-card .btn{justify-self:start;background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:16px;list-style:none;margin:0;padding:0}
+.tool{position:relative;border:1px solid var(--line);border-radius:16px;padding:22px 20px 20px;display:grid;gap:10px;align-content:start;background:var(--paper);overflow:hidden}
+.tool::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:var(--c)}
+.tool .num{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+.tool h3{font-size:1.45rem;font-weight:800;letter-spacing:-.02em}
+.tool p{color:var(--ink-soft);font-size:1rem;line-height:1.5}
+.tool a.cover{display:block;border:0;padding:0;margin:0 0 6px;border-radius:10px;overflow:hidden;justify-self:stretch;box-shadow:0 0 0 1px var(--line)}
+.tool a.cover:hover{background:none}
+.tool a.cover img{display:block;width:100%;height:auto;transition:transform .2s ease}
+.tool a.cover:hover img{transform:scale(1.03)}
+@media (prefers-reduced-motion:reduce){.tool a.cover img{transition:none}}
+.tool a:not(.cover){justify-self:start;font-family:var(--display);font-weight:700;font-size:.95rem;text-decoration:none;color:var(--acc);border:2px solid var(--acc);border-radius:999px;padding:8px 16px;margin-top:4px}
+.tool a:not(.cover):hover{background:var(--acc);color:var(--on-acc)}
+.tools-note{margin-top:18px;color:var(--ink-soft);font-size:1rem}
 </style>
 
 <header class="nav">
@@ -189,6 +214,7 @@ footer .wrap{display:grid;gap:20px}
     <a class="logo" href="#top">Paul<span>a</span>lytics</a>
     <ul>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="#tools">Data tools</a></li>
       <li><a href="#code">GitHub</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#connect">Connect</a></li>
@@ -285,6 +311,89 @@ footer .wrap{display:grid;gap:20px}
         </div>
         <a class="btn ghsolid" href="https://github.com/DrPaulaEkene" target="_blank" rel="noopener">Visit my GitHub ↗</a>
       </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Demystify data tools</p>
+        <h2>Meet the tool before you open it.</h2>
+        <p>One short, colourful guide for each tool: what it is for, where it stops, every formula and function worth knowing, and a real example for each. Free to read and download.</p>
+      </div>
+      <div class="story">
+        <div class="story-text">
+          <p>When I started learning data, I didn't know where to begin. I jumped from tool to tool and from one video to the next, opening software I didn't understand and closing it again feeling like maybe this wasn't for me. Every tool seemed to speak its own language, and there was no single place that told me what a tool was for, what it couldn't do, or which formula I actually needed.</p>
+          <p>It took me a long time to get a grip on the tools. When I finally did, I promised myself that the people coming after me would not have to feel that lost.</p>
+          <p class="why-line">So I made the guides I wish I'd had. Read one before you attempt the tool, get a gentle nudge in the right direction, and when you open it, you'll already know what you're looking at and where you're going.</p>
+          <p class="sig">Paula</p>
+        </div>
+        <div class="start-card">
+          <p class="label">Start here</p>
+          <h3>Which data tool, when?</h3>
+          <p>Not sure where to begin? This two page map compares all eight tools, shows which one fits which job, and the order I recommend you learn them.</p>
+          <a class="btn" href="guides/start-here.pdf" target="_blank" rel="noopener">Open the map ↗</a>
+        </div>
+      </div>
+      <ul class="tool-grid">
+        <li class="tool" style="--c:#1E7145">
+          <a class="cover" href="guides/excel.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="guides/covers/excel.jpg" alt="" width="496" height="702" loading="lazy"></a>
+          <span class="num">Guide 1 of 8 · 6 pages</span>
+          <h3>Excel</h3>
+          <p>Formulas, PivotTables and Power Query, from SUM to LAMBDA, with a real example for every function.</p>
+          <a href="guides/excel.pdf" target="_blank" rel="noopener">Read the guide ↗</a>
+        </li>
+        <li class="tool" style="--c:#0B7A4B">
+          <a class="cover" href="guides/google-sheets.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="guides/covers/google-sheets.jpg" alt="" width="496" height="702" loading="lazy"></a>
+          <span class="num">Guide 2 of 8 · 6 pages</span>
+          <h3>Google Sheets</h3>
+          <p>Live teamwork, QUERY, IMPORTRANGE and the AI function, plus what Sheets does that Excel can't.</p>
+          <a href="guides/google-sheets.pdf" target="_blank" rel="noopener">Read the guide ↗</a>
+        </li>
+        <li class="tool" style="--c:#00758F">
+          <a class="cover" href="guides/sql.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="guides/covers/sql.jpg" alt="" width="496" height="702" loading="lazy"></a>
+          <span class="num">Guide 3 of 8 · 6 pages</span>
+          <h3>SQL</h3>
+          <p>Ask databases questions. MySQL, with PostgreSQL, SQL Server and SQLite side by side.</p>
+          <a href="guides/sql.pdf" target="_blank" rel="noopener">Read the guide ↗</a>
+        </li>
+        <li class="tool" style="--c:#2F5F98">
+          <a class="cover" href="guides/python.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="guides/covers/python.jpg" alt="" width="496" height="702" loading="lazy"></a>
+          <span class="num">Guide 4 of 8 · 6 pages</span>
+          <h3>Python</h3>
+          <p>pandas, matplotlib and seaborn, from your very first line to your first machine learning model.</p>
+          <a href="guides/python.pdf" target="_blank" rel="noopener">Read the guide ↗</a>
+        </li>
+        <li class="tool" style="--c:#B07A00">
+          <a class="cover" href="guides/power-bi.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="guides/covers/power-bi.jpg" alt="" width="496" height="702" loading="lazy"></a>
+          <span class="num">Guide 5 of 8 · 6 pages</span>
+          <h3>Power BI</h3>
+          <p>Power Query, star schemas, DAX and dashboards that refresh themselves.</p>
+          <a href="guides/power-bi.pdf" target="_blank" rel="noopener">Read the guide ↗</a>
+        </li>
+        <li class="tool" style="--c:#5B3E96">
+          <a class="cover" href="guides/tableau.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="guides/covers/tableau.jpg" alt="" width="496" height="702" loading="lazy"></a>
+          <span class="num">Guide 6 of 8 · 6 pages</span>
+          <h3>Tableau</h3>
+          <p>Drag and drop charts, LOD expressions and a portfolio on Tableau Public.</p>
+          <a href="guides/tableau.pdf" target="_blank" rel="noopener">Read the guide ↗</a>
+        </li>
+        <li class="tool" style="--c:#2B6CB0">
+          <a class="cover" href="guides/r.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="guides/covers/r.jpg" alt="" width="496" height="702" loading="lazy"></a>
+          <span class="num">Guide 7 of 8 · 6 pages</span>
+          <h3>R</h3>
+          <p>The tidyverse, ggplot2 and the right statistical test for every question.</p>
+          <a href="guides/r.pdf" target="_blank" rel="noopener">Read the guide ↗</a>
+        </li>
+        <li class="tool" style="--c:#A8324A">
+          <a class="cover" href="guides/spss.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="guides/covers/spss.jpg" alt="" width="496" height="702" loading="lazy"></a>
+          <span class="num">Guide 8 of 8 · 6 pages</span>
+          <h3>SPSS</h3>
+          <p>Every common test, menu by menu, with syntax and APA style write ups.</p>
+          <a href="guides/spss.pdf" target="_blank" rel="noopener">Read the guide ↗</a>
+        </li>
+      </ul>
+      <p class="tools-note">Every guide goes from beginner to advanced, with a checklist so you can track your progress. Open them on your phone, print them, or keep them beside you while you practise.</p>
     </div>
   </section>
 
